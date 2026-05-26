@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emarket</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<header>
+    <h1>eMarketplace</h1>
+    <button class="addNew" onclick="openAddItem()">New</button>
+</header>
+
+<div class="body">
+    <div class="itemInfo">
+        <img src="" alt="">
+        <p class="itemName"></p>
+        <p class="itemPrice"></p>
+    </div>
+</div>
+
+<footer>
+    <button class="previous" onclick="prevPage()"> < </button>
+    <p class="pageNumb"></p>
+    <button class="next" onclick="nextPage()"> > </button>
+</footer>
+
+<script th:src="@{/app.js}"> </script>
+</body>
+</html>

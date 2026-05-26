@@ -1,0 +1,57 @@
+html,body{
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color:rgb(245, 245, 245) ;
+}
+header{
+   background-color: rgb(99, 103, 255);
+   display: flex;
+   align-items: center;
+   padding-left: 2%;
+   padding-right:2% ;
+   margin: none;
+   height: 10%;
+}
+header h1 {
+    width:10% ;
+    color: white;
+    font-family: Saira Stencil;
+}
+.body{
+    display: flex;
+    justify-content: center;
+    padding: 10%;
+    height: 90%;
+}
+
+.item{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+}
+.item img{
+    height:50% ;
+}
+.nameAndPrice{
+    display: flex;
+    gap: 50%;
+
+}
+.name{
+    width: 30% ;
+}
+.price{
+    width: 20%;
+    color: rgb(99, 103, 255);
+    font-weight: 500;
+}
+.date{
+    color: grey;
+}
+.description{
+    overflow: scroll;
+}

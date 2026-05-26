@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link th:href="@{/new-item.css}" rel="stylesheet">
+</head>
+<body>
+<header>
+  <h1>eMarketplace</h1>
+</header>
+
+<div class="body">
+
+  <div class="addForm">
+
+    <h1>Add new item</h1>
+
+    <div class="nameAndPrice">
+
+      <div class="form">
+        <p>Title</p>
+        <input type="text" name="title">
+      </div>
+
+      <div class="form">
+        <p>Price</p>
+        <input type="text" name="price">
+      </div>
+
+    </div>
+
+    <div class="form">
+      <p>Photo</p>
+      <input type="text" name="photoUrl">
+    </div>
+
+    <div class="form" id="description">
+      <p>Description</p>
+      <input type="text" name="description" class="descriptionInput">
+    </div>
+
+    <button type="submit">Submit</button>
+
+  </div>
+</div>
+<script th:src="@{/new-item.js}"></script>
+</body>
+</html>
